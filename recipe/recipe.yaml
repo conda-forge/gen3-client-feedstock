@@ -1,5 +1,5 @@
 context:
-  version: "2026.12"
+  version: "2027.01"
 
 package:
   name: gen3-client
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/uc-cdis/cdis-data-client/archive/${{ version }}.tar.gz
-  sha256: c01c7ba6a32568967110d67be7fa20350f09b4718b042bf1b62090b95ef95820
+  sha256: f9f6e823dc0ee11ea432cc7f6d973d8a46fdbdf78ab8cb731ad5b6491ab84251
 
 build:
   number: 0
